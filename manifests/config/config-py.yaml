@@ -11,7 +11,6 @@ data:
   CANDIDATE_INVITATION_ROUTING_KEY: "topic.candidate.invitation"
 
   KAFKA_CONSUMER_GROUP: "themus-workers"
-  KAFKA_SECURITY_PROTOCOL: "SASL_SSL"
   KAFKA_CLIENT_DNS_LOOKUP: "use_all_dns_ips"
   KAFKA_SESSION_TIMEOUT_MS: "45000"
   KAFKA_ACKS: "all"

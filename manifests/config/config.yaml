@@ -16,9 +16,6 @@ data:
   GITHUB_USERNAME: "themus-gh"
   GITHUB_APP_NAME: "themus-bot"
 
-  # Github connect link:
-  # https://github.com/login/oauth/authorize?client_id=Ov23li56c5Z3ObGlBhut&scope=repo,user
-
   # 30 minutes (in milliseconds)
   JWT_ACCESS_EXPIRATION: "1800000"
   # 7 days (in milliseconds)
