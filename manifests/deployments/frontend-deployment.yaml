@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: themus-frontend
+  labels:
+    app: themus-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: themus-frontend
+  template:
+    metadata:
+      labels:
+        app: themus-frontend
+    spec:
+      containers:
+      - name: themus-frontend
+        image: us-central1-docker.pkg.dev/maximal-plate-444121-g9/my-repo/themus-frontend:latest
+        ports:
+        - containerPort: 80
+        resources:
+          requests:
+            memory: "128Mi"
+            cpu: "100m"
+          limits:
+            memory: "256Mi"
+            cpu: "200m"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: themus-frontend-service
+  labels:
+    app: themus-frontend
+spec:
+  selector:
+    app: themus-frontend
+  ports:
+  - port: 80
+    targetPort: 80
+  type: ClusterIP

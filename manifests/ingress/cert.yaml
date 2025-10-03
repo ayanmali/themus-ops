@@ -1,0 +1,8 @@
+apiVersion: networking.gke.io/v1
+kind: ManagedCertificate
+metadata:
+  name: themus-api-cert
+spec:
+  domains:
+    - themus.dev
+    - api.themus.dev

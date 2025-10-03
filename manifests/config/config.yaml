@@ -1,0 +1,37 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: themus-config
+data:
+  # for prod
+  SERVER_HOST: "api.themus.dev"
+  CLIENT_HOST: "themus.dev"
+  SERVER_PORT: "80"
+  API_URL: "https://api.themus.dev"
+  # TODO: change to actual url
+  PYTHON_SERVICE_URL: "https://api.themus.dev"
+
+  DOMAIN_NAME: "themus.dev"
+
+  GITHUB_USERNAME: "themus-gh"
+  GITHUB_APP_NAME: "themus-bot"
+
+  # Github connect link:
+  # https://github.com/login/oauth/authorize?client_id=Ov23li56c5Z3ObGlBhut&scope=repo,user
+
+  # 30 minutes (in milliseconds)
+  JWT_ACCESS_EXPIRATION: "1800000"
+  # 7 days (in milliseconds)
+  JWT_REFRESH_EXPIRATION: "604800000"
+
+  CANDIDATE_INVITATION_TOPIC_EXCHANGE_NAME: "candidate.invitation.topic"
+  CANDIDATE_INVITATION_TOPIC_QUEUE_NAME: "candidate.invitation.queue"
+  CANDIDATE_INVITATION_ROUTING_KEY: "topic.candidate.invitation"
+
+  KAFKA_CONSUMER_GROUP: "themus-workers"
+  KAFKA_CLIENT_DNS_LOOKUP: "use_all_dns_ips"
+  KAFKA_SESSION_TIMEOUT_MS: "45000"
+  KAFKA_ACKS: "all"
+  KAFKA_CONSUMER_AUTO_OFFSET: "earliest"
+
+  CACHE_KEY_PREFIX: "cache:"
